@@ -14,5 +14,5 @@ jobs:
     with:
       title: Crimson Music
       packages: gtk4-devel libadwaita-devel webkitgtk4-devel libsoup-devel sqlite3-devel gstreamer-devel gstreamer-plugins-base-devel
-      arch-packages: gtk4 libadwaita webkitgtk-6.0 libsoup3 sqlite gstreamer gst-plugins-base gst-plugins-good
+      arch-packages: gtk4 libadwaita webkitgtk-6.0 libsoup3 sqlite gstreamer gst-plugins-base gst-plugins-good gst-libav
     secrets: inherit
