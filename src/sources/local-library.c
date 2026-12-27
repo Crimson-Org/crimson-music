@@ -202,9 +202,7 @@ static char *get_choices_path(void) {
 static GHashTable *load_choices(void) {
 	GHashTable *table = g_hash_table_new_full(g_str_hash, g_str_equal, g_free, g_free);
 	g_autofree char *path = get_choices_path();
-	g_autoptr(GKeyFile) file = g_key_file_new();
-	if (!g_key_file_load_from_file(file, path, G_KEY_FILE_NONE, NULL))
-		return table;
+	g_autoptr(GKeyFile) file = load_key_file(path, G_KEY_FILE_NONE);
 	g_auto(GStrv) keys = g_key_file_get_keys(file, CHOICES_GROUP, NULL, NULL);
 	for (char **key = keys; key && *key; key++)
 		g_hash_table_insert(table, g_strdup(*key), g_key_file_get_string(file, CHOICES_GROUP, *key, NULL));

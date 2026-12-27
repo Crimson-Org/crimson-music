@@ -8,12 +8,10 @@
 	<description>
 		<p>A player for YouTube Music with a sidebar of your playlists and the songs in each one.</p>
 	</description>
-	<developer id="io.github.CrimsonOrg">
+	<developer id="io.github.crimsonorg">
 		<name>Crimson</name>
 	</developer>
-	<releases>
-		<release version="0.1.0" date="2026-10-20"/>
-	</releases>
+	<url type="homepage">https://github.com/Crimson-Org/crimson-music</url>
 	<launchable type="desktop-id">io.github.CrimsonOrg.CrimsonMusic.desktop</launchable>
 	<provides>
 		<binary>crimson-music</binary>
